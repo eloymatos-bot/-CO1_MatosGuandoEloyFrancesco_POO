@@ -1,0 +1,103 @@
+<!-- Created with Jaspersoft Studio version 7.0.6.final using JasperReports Library version 7.0.6-5d2a603fdc6b3db8f842a83383e594f41891534d  -->
+<jasperReport name="products" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="654a4924-185b-4174-b9cc-57f1b916216a">
+	<property name="com.jaspersoft.studio.data.sql.tables" value="dmFsbGV0ZWNoLnByb2R1Y3RvcyBBUyAsMTA4LDE1NSw2ODk1NzMxYi04MzQzLTQ5ZjItYjBhYS0y&#xa;ZDQ1YThjMGI4MWU7"/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="VALLETECH"/>
+	<query language="SQL"><![CDATA[SELECT id,
+	nombre,
+	categoria,
+	precio,
+	stock
+FROM valletech.productos]]></query>
+	<field name="id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="productos"/>
+	</field>
+	<field name="nombre" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="productos"/>
+	</field>
+	<field name="categoria" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="categoria"/>
+		<property name="com.jaspersoft.studio.field.label" value="categoria"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="productos"/>
+	</field>
+	<field name="precio" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="precio"/>
+		<property name="com.jaspersoft.studio.field.label" value="precio"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="productos"/>
+	</field>
+	<field name="stock" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="stock"/>
+		<property name="com.jaspersoft.studio.field.label" value="stock"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="productos"/>
+	</field>
+	<group name="id">
+		<expression><![CDATA[$F{id}]]></expression>
+	</group>
+	<group name="nombre">
+		<expression><![CDATA[$F{nombre}]]></expression>
+	</group>
+	<group name="categoria">
+		<expression><![CDATA[$F{categoria}]]></expression>
+	</group>
+	<group name="precio">
+		<expression><![CDATA[$F{precio}]]></expression>
+	</group>
+	<group name="stock">
+		<expression><![CDATA[$F{stock}]]></expression>
+	</group>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="bb6e8e2d-b2c9-4b63-af6b-9de4b4a99b92" x="351" y="30" width="100" height="30">
+			<text><![CDATA[Reporte de Productos]]></text>
+		</element>
+	</title>
+	<columnHeader height="31" splitType="Stretch">
+		<element kind="staticText" uuid="ef2031e1-64e5-4e10-be73-ade67ef4e84a" x="230" y="0" width="100" height="30">
+			<text><![CDATA[nombre]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e2ce5f8e-f28d-4823-92f3-f41592e16eeb"/>
+		</element>
+		<element kind="staticText" uuid="7129f106-0dff-49e3-914d-7c27d572f737" x="130" y="0" width="100" height="30">
+			<text><![CDATA[id]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="38a9c99b-c726-4974-830a-5afac81f6fcf"/>
+		</element>
+		<element kind="staticText" uuid="118ec402-c210-44d8-bb47-4fe3f5e03054" x="330" y="0" width="100" height="30">
+			<text><![CDATA[categoria]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3c9c8305-9525-4bfb-bc38-a5f809f8dda4"/>
+		</element>
+		<element kind="staticText" uuid="294ad3a5-a21a-4814-b173-5885e02deb33" x="430" y="0" width="100" height="30">
+			<text><![CDATA[precio]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2ae7b6ca-459e-4636-9a51-98391b30107b"/>
+		</element>
+		<element kind="staticText" uuid="6fcd058d-2a29-4b56-abdc-23a5e8861f08" x="530" y="0" width="100" height="30">
+			<text><![CDATA[stock]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1d794930-aaf1-412f-b23a-65653da112ab"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="31" splitType="Stretch">
+			<element kind="textField" uuid="5674ab02-cac2-4cd0-9179-44b1110a2fd9" x="230" y="0" width="100" height="30">
+				<expression><![CDATA[$F{nombre}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e2ce5f8e-f28d-4823-92f3-f41592e16eeb"/>
+			</element>
+			<element kind="textField" uuid="f83ade24-9188-4dcf-9311-0cd6903e177a" x="130" y="0" width="100" height="30">
+				<expression><![CDATA[$F{id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="38a9c99b-c726-4974-830a-5afac81f6fcf"/>
+			</element>
+			<element kind="textField" uuid="604e28df-4f47-4ede-a00c-a224048baf1d" x="330" y="0" width="100" height="30">
+				<expression><![CDATA[$F{categoria}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3c9c8305-9525-4bfb-bc38-a5f809f8dda4"/>
+			</element>
+			<element kind="textField" uuid="3be2fcdd-c4db-4937-87a6-89f113c2c40e" x="430" y="0" width="100" height="30">
+				<expression><![CDATA[$F{precio}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2ae7b6ca-459e-4636-9a51-98391b30107b"/>
+			</element>
+			<element kind="textField" uuid="5e6e930c-c485-44e3-8926-b012629438fe" x="530" y="0" width="100" height="30">
+				<expression><![CDATA[$F{stock}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1d794930-aaf1-412f-b23a-65653da112ab"/>
+			</element>
+		</band>
+	</detail>
+</jasperReport>
